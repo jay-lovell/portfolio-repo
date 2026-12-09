@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "devDependencies": {
-    "sass": "^1.73.1"
+    "sass": "^1.109.0"
   },
   "scripts": {
     "build:sass": "sass --no-source-map presc/weight/weightcalc.scss:presc/weight/weightcalc.css",
